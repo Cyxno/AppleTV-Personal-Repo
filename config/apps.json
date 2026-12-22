@@ -14,20 +14,52 @@
       "subtitle": "Twitch lives and VODs on Apple TV (test build)",
       "localizedDescription": "Apple TV test build of TwitchUnblock. This upstream feed may contain experimental builds.",
       "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "upstreamType": "altstore_manifest",
       "upstreamManifest": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/test-17d298/apps-tv.json",
       "upstreamBundleIdentifier": "com.mxfia19.TwitchUnblockTV",
       "isTestBuild": true
     },
     {
+      "key": "reacttube",
+      "name": "ReactTube",
+      "bundleIdentifier": "com.duell10111.reacttube",
+      "developerName": "Duell10111",
+      "subtitle": "Ad-free YouTube and YouTube Music for Apple TV",
+      "localizedDescription": "Ad-free YouTube client for Apple TV with SponsorBlock, YouTube Music, and local playlists. Built from the official open-source tvOS release; no ads or tracking.",
+      "iconURL": "https://raw.githubusercontent.com/Duell10111/ReactTube/v0.6.0/assets/images/ios_icon.png",
+      "upstreamType": "github_release",
+      "upstreamRepository": "Duell10111/ReactTube",
+      "upstreamPage": "https://github.com/Duell10111/ReactTube",
+      "assetName": "reacttube-tvos-no-siri.ipa",
+      "minimumOSVersion": "16.4"
+    },
+    {
+      "key": "smarttube",
+      "name": "SmartTube for Apple TV",
+      "bundleIdentifier": "com.lacrowx.smarttube",
+      "developerName": "Lacrowx",
+      "subtitle": "Native ad-free YouTube with SponsorBlock and DeArrow (tvOS 26.6+)",
+      "localizedDescription": "Native Apple TV YouTube client with no ads, SponsorBlock, DeArrow, up to 4K and Apple's native player. Requires tvOS 26.6 or later.",
+      "iconURL": "https://raw.githubusercontent.com/Lacrowx/smarttube-tvos/main/docs/screenshots/icon.png",
+      "upstreamType": "github_release",
+      "upstreamRepository": "Lacrowx/smarttube-tvos",
+      "upstreamPage": "https://github.com/Lacrowx/smarttube-tvos",
+      "assetPattern": "SmartTube-{version}.ipa",
+      "minimumOSVersion": "26.6"
+    }
+  ],
+  "blockedApps": [
+    {
       "key": "mutube",
       "name": "MuTube",
       "bundleIdentifier": "com.google.tvos.youtube",
-      "developerName": "MuTube community build",
-      "subtitle": "Unofficial YouTube client for Apple TV",
-      "localizedDescription": "Unofficial tvOS YouTube client based on TizenTube. Current upstream file is pinned to version 4.54.01; updates depend on the upstream maintainer replacing or versioning that IPA.",
-      "ipaURL": "https://raw.githubusercontent.com/akorshun/tvos-sideload-apps/master/mutube_4.54.01.ipa",
+      "upstreamType": "github_file",
       "upstreamPage": "https://github.com/akorshun/tvos-sideload-apps",
-      "expectedVersion": "4.54.01"
+      "rawUrl": "https://raw.githubusercontent.com/akorshun/tvos-sideload-apps/master/mutube_4.54.01.ipa",
+      "lfsUrl": "https://media.githubusercontent.com/media/akorshun/tvos-sideload-apps/master/mutube_4.54.01.ipa",
+      "expectedVersion": "4.54.01",
+      "publication": "blocked",
+      "blockReason": "Expected bundle ID com.google.tvos.youtube does not match the actual IPA bundle ID com.google.ios.youtube. Publication stays blocked until the user clarifies the intended bundle ID; raw.githubusercontent.com also serves a Git LFS pointer instead of the IPA."
     }
   ]
 }
