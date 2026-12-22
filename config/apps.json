@@ -1,0 +1,33 @@
+{
+  "source": {
+    "name": "Apple TV Personal Repo",
+    "identifier": "com.cyxno.appletv-personal-repo",
+    "subtitle": "Verified Apple TV apps",
+    "website": "https://github.com/Cyxno/AppleTV-Personal-Repo"
+  },
+  "apps": [
+    {
+      "key": "twitchunblock",
+      "name": "TwitchUnblock TV",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblockTV",
+      "developerName": "MXFia19",
+      "subtitle": "Twitch lives and VODs on Apple TV (test build)",
+      "localizedDescription": "Apple TV test build of TwitchUnblock. This upstream feed may contain experimental builds.",
+      "iconURL": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/assets/icon.png",
+      "upstreamManifest": "https://raw.githubusercontent.com/MXFia19/TwitchUnblock/test-17d298/apps-tv.json",
+      "upstreamBundleIdentifier": "com.mxfia19.TwitchUnblockTV",
+      "isTestBuild": true
+    },
+    {
+      "key": "mutube",
+      "name": "MuTube",
+      "bundleIdentifier": "com.google.tvos.youtube",
+      "developerName": "MuTube community build",
+      "subtitle": "Unofficial YouTube client for Apple TV",
+      "localizedDescription": "Unofficial tvOS YouTube client based on TizenTube. Current upstream file is pinned to version 4.54.01; updates depend on the upstream maintainer replacing or versioning that IPA.",
+      "ipaURL": "https://raw.githubusercontent.com/akorshun/tvos-sideload-apps/master/mutube_4.54.01.ipa",
+      "upstreamPage": "https://github.com/akorshun/tvos-sideload-apps",
+      "expectedVersion": "4.54.01"
+    }
+  ]
+}
